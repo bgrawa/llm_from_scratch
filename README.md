@@ -1,7 +1,7 @@
 # Building an LLM from Scratch
 
 An educational implementation of a large language model
-from scratch, following Sebastian Raschka's book.
+built from scratch, following Sebastian Raschka's book.
 
 ## Development Roadmap
 
